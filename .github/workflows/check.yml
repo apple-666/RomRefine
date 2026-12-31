@@ -1,0 +1,23 @@
+name: Check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.14']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - name: Reproduce example
+        working-directory: examples/firmware
+        run: |
+          python demo.py > sample.json
+          python ../../tools/romrefine.py report sample.json > actual.md
+          diff -u REPORT.md actual.md
+          python ../../tools/romrefine.py lint-diff before.json after.json approvals.json

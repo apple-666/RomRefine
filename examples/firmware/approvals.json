@@ -1,0 +1,10 @@
+[
+  {
+    "file": "src/sensor.c",
+    "message": 714,
+    "scope": "file",
+    "owner": "fixture-only",
+    "reason": "Synthetic comparison only",
+    "until": "2099-12-31"
+  }
+]

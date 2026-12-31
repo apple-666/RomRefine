@@ -1,0 +1,20 @@
+[
+  {
+    "file": "src/sensor.c",
+    "message": 714,
+    "line": 3,
+    "text": "Example A"
+  },
+  {
+    "file": "src/sensor.h",
+    "message": 714,
+    "line": 5,
+    "text": "Control B"
+  },
+  {
+    "file": "src/sensor.c",
+    "message": 715,
+    "line": 5,
+    "text": "Control C"
+  }
+]

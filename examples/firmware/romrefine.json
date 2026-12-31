@@ -1,0 +1,11 @@
+{
+  "mode": "module",
+  "files": [
+    "src/sensor.c",
+    "src/sensor.h"
+  ],
+  "rules": [
+    "A disconnected sensor must not block the main loop."
+  ],
+  "ignore": []
+}
